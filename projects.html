@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Projects, hackathon awards, and open-source contributions by WonSeok RYOU." />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Work | WonSeok RYOU</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/ibm-plex-mono/IBMPlexMono-Regular.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="assets/fonts/ibm-plex-sans/IBMPlexSans-Variable.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="shell">
+      <header class="site-header">
+        <a class="wordmark" href="index.html" aria-label="WonSeok RYOU, home">WonSeok RYOU</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="projects.html" aria-current="page">Work</a>
+          <a href="about.html">About</a>
+        </nav>
+      </header>
+      <main id="main">
+        <header class="page-intro">
+          <h1>Work</h1>
+        </header>
+        <nav class="section-nav" aria-label="On this page">
+          <a href="#projects">Projects</a><a href="#awards">Awards</a><a href="#open-source">Open source</a>
+        </nav>
+        <section class="work-section" id="projects" aria-labelledby="projects-title">
+          <h2 id="projects-title">Projects</h2>
+          <div class="project-list">
+          <a class="project-entry" href="projects/hwp-easy.html">
+            <div><h3>HWP Easy</h3><p class="project-kind">Developer tools<br />Personal project</p></div>
+            <div><p class="summary">Read and edit HWP documents from Codex, Claude Code, and Cursor, with shared installation, save checks, and recovery workflows.</p><p class="tools">Node.js, JavaScript, WebAssembly, @rhwp/core</p></div>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="project-entry" href="projects/llm-investment-research.html">
+            <div><h3>LLM Investment Signal Research</h3><p class="project-kind">AI research<br />Individual graduation project</p></div>
+            <div><p class="summary">A reproducible pipeline to compare how financial inputs change LLM investment signals, across backtests and a separate forward test.</p><p class="tools">Python, Streamlit, DART API, LLM APIs</p></div>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="project-entry" href="projects/oh-my-neuro.html">
+            <div><h3>OH MY NEURO</h3><p class="project-kind">Retrieval systems<br />Team project</p></div>
+            <div><p class="summary">Local-first document search with relevance checks, bounded re-search, and answers linked to their original files.</p><p class="tools">Python, LangGraph, ChromaDB, MCP</p></div>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="project-entry" href="projects/iri.html">
+            <div><h3>IRI</h3><p class="project-kind">Conversational AI<br />Team project</p></div>
+            <div><p class="summary">A voice conversation service for children, with Kanana model serving, input/output checks, and response-pipeline evaluation.</p><p class="tools">Python, Kanana, RunPod</p></div>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+          </div>
+        </section>
+        <section class="work-section" id="awards" aria-labelledby="awards-title">
+          <h2 id="awards-title">Awards</h2>
+          <div class="project-list">
+            <a class="project-entry" href="projects/argus.html">
+              <div><h3>ARGUS</h3><p class="project-kind">JunctionX Korea 2026<br />August 2026</p></div>
+              <div><p class="award-result">Overall Winner<br />1st Place, Lablup &amp; FuriosaAI joint track</p><p class="summary">An AI:GO agent squad for benchmark problem solving, with ARGUS monitoring its execution.</p></div>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="project-entry" href="projects/ooops.html">
+              <div><h3>OOOPS</h3><p class="project-kind">Cursor Hackathon Seoul vol.3<br />June 2026</p></div>
+              <div><p class="award-result">Winner</p><p class="summary">A desktop hub for local AI tools, process status, ports, and system resources.</p></div>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </section>
+        <section class="work-section" id="open-source" aria-labelledby="open-source-title">
+          <h2 id="open-source-title">Open source</h2>
+          <article class="contribution-entry">
+            <div><h3>Microsoft TokenEconomizer</h3><p class="project-kind"><time datetime="2026-11-03">November 2026</time><br />Merged upstream</p></div>
+            <div>
+              <p>I contributed <code>te status --explain</code> to explain saved configuration and diagnostic state without model calls or applying changes, and added regression coverage.</p>
+              <div class="link-row"><a href="https://github.com/microsoft/TokenEconomizer/commits?author=spark142857142857" target="_blank" rel="noreferrer">View contributions <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+        </section>
+      </main>
+      <footer class="site-footer">
+        <span>WonSeok RYOU</span>
+        <div class="footer-links"><a href="about.html">About</a><a href="mailto:spark142857@gmail.com">spark142857@gmail.com</a></div>
+      </footer>
+    </div>
+  </body>
+</html>

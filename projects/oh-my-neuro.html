@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Search personal documents, and trace answers back to the source." />
+    <meta name="theme-color" content="#ffffff" />
+    <title>OH MY NEURO | WonSeok RYOU</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../assets/fonts/ibm-plex-mono/IBMPlexMono-Regular.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="../assets/fonts/ibm-plex-sans/IBMPlexSans-Variable.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="shell">
+      <header class="site-header">
+        <a class="wordmark" href="../index.html" aria-label="WonSeok RYOU, home">WonSeok RYOU</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="../index.html">Home</a>
+          <a href="../projects.html" aria-current="page">Work</a>
+          <a href="../about.html">About</a>
+        </nav>
+      </header>
+      <main id="main">
+        <header class="page-intro detail-intro">
+          <a class="back-link" href="../projects.html#projects">← All projects</a>
+          <p class="eyebrow">Retrieval systems</p>
+          <div class="detail-heading">
+            <div>
+              <h1>OH MY NEURO</h1>
+              <p class="project-summary">Search personal documents, and trace answers back to the source.</p>
+            </div>
+            <nav class="project-links" aria-label="Project links">
+              <a href="https://github.com/jbaehova/oh-my-neuro" target="_blank" rel="noreferrer">GitHub</a>
+            </nav>
+          </div>
+        </header>
+        <div class="detail-layout">
+          <div class="detail-copy">
+            <section aria-labelledby="overview-title">
+              <h2 id="overview-title">Overview</h2>
+              <p>A local-first RAG system for searching personal documents. My work focused on retrieval control, shared LLM integration, and the connection between answers and their sources.</p>
+            </section>
+            <section aria-labelledby="contribution-title">
+              <h2 id="contribution-title">My work</h2>
+              <ul>
+                <li><strong>Relevance-aware retrieval.</strong> Implemented relevance checks, question rewriting, and bounded re-search in LangGraph.</li>
+                <li><strong>Clear handling of missing evidence.</strong> Added an insufficient-evidence response when relevant material could not be found.</li>
+                <li><strong>Model and source integration.</strong> Implemented a shared LLM wrapper and Korean Law MCP integration, and connected answer citations to the original local files.</li>
+              </ul>
+            </section>
+            <section class="outcome" aria-labelledby="outcome-title">
+              <h2 id="outcome-title">Retrieval behavior</h2>
+              <p>The retrieval flow can re-search within a defined limit, acknowledge missing evidence, and link users back to original files for verification.</p>
+            </section>
+          </div>
+          <aside aria-label="Project facts">
+            <dl class="project-facts">
+              <div><dt>Project type</dt><dd>Team project</dd></div>
+              <div><dt>Built with</dt><dd>Python, LangGraph, ChromaDB, MCP</dd></div>
+            </dl>
+          </aside>
+        </div>
+        <a class="next-project" href="iri.html">
+          <span>Next project<strong>IRI</strong></span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </main>
+      <footer class="site-footer">
+        <span>WonSeok RYOU</span>
+        <div class="footer-links"><a href="../about.html">About</a><a href="mailto:spark142857@gmail.com">spark142857@gmail.com</a></div>
+      </footer>
+    </div>
+  </body>
+</html>

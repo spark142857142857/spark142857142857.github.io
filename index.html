@@ -3,62 +3,90 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Personal portfolio of WonSeok RYOU, a Computer Science student." />
-    <title>WonSeok RYOU | Portfolio</title>
+    <meta name="description" content="WonSeok RYOU builds AI applications and developer tools." />
+    <meta name="theme-color" content="#ffffff" />
+    <title>WonSeok RYOU</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/ibm-plex-mono/IBMPlexMono-Regular.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="assets/fonts/ibm-plex-sans/IBMPlexSans-Variable.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
-    <div class="layout">
-      <aside class="sidebar">
-        <!-- Replace the placeholders below with your own information. -->
-        <h1>WonSeok RYOU</h1>
-        <p class="role">Computer Science Student</p>
-        <p class="location">Seoul, South Korea</p>
-
-        <nav aria-label="Profile links">
-          <a href="https://github.com/spark142857142857" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://www.linkedin.com/in/wonstone/" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="mailto:spark142857@gmail.com">spark142857@gmail.com</a>
+  <body class="home">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="shell">
+      <header class="site-header">
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="projects.html">Work</a>
+          <a href="about.html">About</a>
         </nav>
-      </aside>
-
-      <main>
-        <section>
-          <h2>Projects</h2>
-
-          <!-- Copy a project article to add another project. -->
-          <article class="item">
-            <div class="item-heading"><h3>GraduateProject</h3></div>
-            <p>LLM-based stock investment signal generation and backtesting system for Korean equities, with a Streamlit dashboard for forward testing.</p>
-            <p class="stack">Python, Gemini, Streamlit, DART API</p>
-            <a href="https://github.com/spark142857142857/graduateproject" target="_blank" rel="noreferrer">GitHub</a>
-          </article>
-
-          <article class="item">
-            <div class="item-heading"><h3>MyPersonalShelf</h3></div>
-            <p>A local-first desktop app for organizing files, folders, notes, media, and links in a personal content hub.</p>
-            <p class="stack">Tauri, React, TypeScript, SQLite</p>
-            <a href="https://github.com/spark142857142857/mypersonalshelf" target="_blank" rel="noreferrer">GitHub</a>
-          </article>
-
-          <article class="item">
-            <div class="item-heading"><h3>Context Translator</h3></div>
-            <p>A Korean-English translator that detects document type and tone, preserves nuance, and explains its translation choices.</p>
-            <p class="stack">Next.js, TypeScript, Gemini, Claude, OpenAI</p>
-            <a href="https://github.com/spark142857142857/context-translator" target="_blank" rel="noreferrer">GitHub</a>
-          </article>
+      </header>
+      <main id="main">
+        <section class="introduction" aria-labelledby="intro-title">
+          <h1 class="identity" id="intro-title">WonSeok RYOU</h1>
+          <p class="intro-copy">I build AI applications and developer tools.</p>
+          <div class="link-row">
+            <a href="https://github.com/spark142857142857" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/wonstone/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="mailto:spark142857@gmail.com">Email</a>
+          </div>
         </section>
 
-        <section>
-          <h2>Activities</h2>
+        <div class="home-columns">
+          <section class="home-projects" aria-labelledby="projects-title">
+            <div class="section-heading">
+              <h2 id="projects-title">Projects</h2>
+            </div>
+            <article class="work-item">
+              <h3><a href="https://github.com/spark142857142857/hwp-easy" target="_blank" rel="noreferrer">HWP Easy</a></h3>
+              <p>Read and edit HWP documents from coding agents.</p>
+            </article>
+            <article class="work-item">
+              <h3><a href="https://github.com/spark142857142857/GraduateProject" target="_blank" rel="noreferrer">LLM Investment Signal Research</a></h3>
+              <p>Comparing financial inputs, backtests, and forward results.</p>
+            </article>
+            <article class="work-item">
+              <h3><a href="https://github.com/jbaehova/oh-my-neuro" target="_blank" rel="noreferrer">OH MY NEURO</a></h3>
+              <p>Local document search with source-linked answers.</p>
+            </article>
+            <article class="work-item">
+              <h3><a href="https://github.com/peerproblem/iri" target="_blank" rel="noreferrer">IRI</a></h3>
+              <p>Model serving and evaluation for a children’s voice service.</p>
+            </article>
+            <a class="section-more" href="projects.html#projects">All projects <span aria-hidden="true">→</span></a>
+          </section>
 
-          <article class="item">
-            <div class="item-heading"><h3>Cursor Hackathon Seoul 3rd</h3><p>Jun 2026</p></div>
-            <p>Award recipient. Built OOOPS with team Cold Start, making AI agent installation and configuration accessible through natural language.</p>
-            <a href="https://www.linkedin.com/pulse/cursor-hackathon-seoul-3rd%EC%97%90%EC%84%9C-%EC%88%98%EC%83%81%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4-%EC%9B%90%EC%84%9D-%EC%9C%A0-lgkdc/" target="_blank" rel="noreferrer">Read more</a>
-          </article>
-        </section>
+          <section class="home-highlights" aria-labelledby="awards-title">
+            <div class="section-heading">
+              <h2 id="awards-title">Awards</h2>
+            </div>
+            <article class="work-item">
+              <h3><a href="https://github.com/peerproblem/argus" target="_blank" rel="noreferrer">JunctionX Korea 2026</a></h3>
+              <p>Overall Winner<br />Lablup &amp; FuriosaAI track, 1st place</p>
+            </article>
+            <article class="work-item">
+              <h3><a href="https://github.com/peerproblem/ooops" target="_blank" rel="noreferrer">Cursor Hackathon Seoul vol.3</a></h3>
+              <p>Winner, with OOOPS</p>
+            </article>
+            <a class="section-more" href="projects.html#awards">Award details <span aria-hidden="true">→</span></a>
+          </section>
+
+          <section class="home-highlights" aria-labelledby="open-source-title">
+            <div class="section-heading">
+              <h2 id="open-source-title">Open source</h2>
+            </div>
+            <article class="work-item">
+              <h3><a href="https://github.com/microsoft/TokenEconomizer/commits?author=spark142857142857" target="_blank" rel="noreferrer">Microsoft TokenEconomizer</a></h3>
+              <p>Contributed configuration diagnostics: <code>te status --explain</code></p>
+            </article>
+            <a class="section-more" href="projects.html#open-source">Contribution details <span aria-hidden="true">→</span></a>
+          </section>
+        </div>
       </main>
+      <footer class="site-footer">
+        <span>Seoul, South Korea</span>
+        <div class="footer-links"><a href="about.html">About</a><a href="mailto:spark142857@gmail.com">spark142857@gmail.com</a></div>
+      </footer>
     </div>
   </body>
 </html>
