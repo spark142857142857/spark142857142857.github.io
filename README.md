@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  My personal website, built with HTML and CSS and hosted on GitHub Pages.
+  My personal website.
 </p>
 
 <p align="center">
