@@ -105,7 +105,8 @@ p { color: var(--muted); }
 .work-section + .work-section { margin-top: 64px; }
 .work-section > h2 { font-size: 22px; font-weight: 700; letter-spacing: 0; margin-bottom: 20px; }
 .award-result { color: var(--ink); font-size: 15px; font-weight: 700; margin-bottom: 10px; }
-.contribution-entry { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 28px; padding: 28px 0; border-block: 1px solid var(--line); }
+.contribution-entry { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 28px; padding: 28px 0; border-bottom: 1px solid var(--line); }
+.contribution-entry:first-of-type { border-top: 1px solid var(--line); }
 .contribution-entry h3 { font-size: 18px; line-height: 1.5; }
 .contribution-entry > div > p:not(.project-kind) { font-size: 15px; }
 .contribution-entry .link-row { font-size: 15px; margin-top: 14px; }
